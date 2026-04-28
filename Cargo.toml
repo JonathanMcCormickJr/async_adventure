@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "00_hello_async",
+    "01_spawn",
+    "02_join",
+    "03_channels",
+    "04_select",
+    "05_streams",
+    "06_async_locks",
+    "07_manual_future",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+publish = false
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"

@@ -1,0 +1,8 @@
+[package]
+name = "manual-future"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+
+[dependencies]
+tokio = { workspace = true }
